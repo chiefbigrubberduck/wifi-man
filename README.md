@@ -44,7 +44,7 @@ To get started, check out the wiki page [here](https://github.com/chiefbigrubber
 * hostname                                                                                                                    
 * bash (newer version (5.0 +), preferably)                                                                                    
 * systemctl (currently, will change in the future)
-* aircrack-ng
+* airmon-ng (part of the aircrack-ng suite)
 * macchanger
 * iwconfig (Pretty-print only.)
 * rfkill                                                                                                                      
